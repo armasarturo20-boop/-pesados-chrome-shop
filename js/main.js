@@ -578,6 +578,16 @@ function applyFilters() {
     return 0;
   });
 
+  // Hide banner if there are any active filters or search terms
+  var banner = document.getElementById('howToBuyBanner');
+  if (banner) {
+    if (terms.length > 0 || cat || brand || stockOnly) {
+      banner.style.display = 'none';
+    } else {
+      banner.style.display = 'block';
+    }
+  }
+
   displayedCount = 0;
   document.getElementById('productsGrid').innerHTML = '';
   renderMore();
