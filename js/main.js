@@ -247,9 +247,9 @@ var SYNONYMS = {
   'faros':      'silvines',
   'silvin':     'silvines',
   'silbine':    'silvines',
-  'lodera':     'loderas',
-  'loderita':   'loderas',
-  'loderas':    'loderas',
+  'lodera':     'lodera',
+  'loderita':   'lodera',
+  'loderas':    'lodera',
   'guardafango':'loderas',
   'guarda':     'loderas',
   'salpicadera':'loderas',
@@ -341,6 +341,8 @@ var SYNONYMS = {
   'vnl':        'vnl',
   'npr':        'npr',
   'nqr':        'nqr',
+  'cristo':     'jesus',
+  'dios':       'jesus'
 };
 
 // ─── DATA LOADING ─────────────────────────────────────────

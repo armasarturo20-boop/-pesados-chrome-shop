@@ -168,6 +168,210 @@
         <p class="section-subtitle">Elige tus productos y mándanos el pedido por WhatsApp</p>
       </div>
 
+
+      <!-- ══ HOW TO BUY BANNER ══ -->
+      <div class="how-to-buy-banner fade-in">
+        <div class="htb-title">📋 ¿Cómo hago mi pedido?</div>
+        <div class="htb-steps">
+          <div class="htb-step">
+            <div class="htb-step-icon">🔍</div>
+            <div class="htb-step-num">1</div>
+            <div class="htb-step-text">Busca tu<br><strong>producto</strong></div>
+          </div>
+          <div class="htb-arrow">→</div>
+          <div class="htb-step">
+            <div class="htb-step-icon">🛒</div>
+            <div class="htb-step-num">2</div>
+            <div class="htb-step-text">Agrégalo al<br><strong>carrito</strong></div>
+          </div>
+          <div class="htb-arrow">→</div>
+          <div class="htb-step">
+            <div class="htb-step-icon">💬</div>
+            <div class="htb-step-num">3</div>
+            <div class="htb-step-text">Manda el pedido<br><strong>por WhatsApp</strong></div>
+          </div>
+          <div class="htb-arrow">→</div>
+          <div class="htb-step">
+            <div class="htb-step-icon">✅</div>
+            <div class="htb-step-num">4</div>
+            <div class="htb-step-text">¡Nosotros lo<br><strong>procesamos!</strong></div>
+          </div>
+        </div>
+        <div class="htb-note">
+          💡 <strong>Tip:</strong> Puedes agregar varios productos al carrito y mandarlos todos juntos en un solo mensaje
+        </div>
+      </div>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesados Chrome Shop — Accesorios Premium para Camiones | Guatemala</title>
+  <meta name="description" content="Accesorios de lujo y cromo para cabezales y camiones pesados en Guatemala. Silvines, loderas, escapes, iluminación LED y más. Envío a todo el país. Compra por WhatsApp.">
+  <meta name="keywords" content="accesorios camiones, cromo para trucks, silvines, loderas, escapes cromados, luces LED, Freightliner, Kenworth, International, Hino, Guatemala">
+  <meta property="og:title" content="Pesados Chrome Shop — Accesorios Premium para Camiones">
+  <meta property="og:description" content="De la cabeza hasta las ruedas. Accesorios de lujo y cromo para tu cabezal.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pesadosgt.com">
+  <meta name="theme-color" content="#FF6B1A">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar-logo">
+        <img src="img/logo.png" alt="Pesados Chrome Shop Logo">
+        <div class="navbar-logo-text">
+          Pesados
+          <span>Chrome Shop</span>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#tienda">Tienda</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#marcas">Marcas</a>
+        <a href="#como-comprar">Cómo Comprar</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#tienda" onclick="openCart()" target="_blank" class="nav-cta">🛒 Mi Carrito</a>
+      </div>
+      <button class="nav-cart-btn" id="cartToggle" aria-label="Carrito">
+        🛒 <span id="cartBadge" class="cart-badge">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="img/hero.jpg" alt="Camión cromado" loading="eager">
+    </div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-pretitle">🚛 Pesados Chrome Shop</div>
+        <h1 class="hero-title">Donde el cromo<br>se encuentra con<br>la carretera</h1>
+        <p class="hero-desc">Accesorios premium para el transportista que convierte su cabezal en una leyenda. <strong>De la cabeza hasta las ruedas.</strong></p>
+        <div class="hero-buttons">
+          <a href="#tienda" class="btn btn-primary">🔥 Explorar Tienda</a>
+          <a href="https://wa.me/50252161532?text=Hola!%20Quiero%20cotizar%20accesorios%20para%20mi%20camion" target="_blank" class="btn btn-whatsapp">🛒 Agregar al Carrito</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-count="840">0</span>
+            <span class="hero-stat-label">Productos</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-count="20">0</span>
+            <span class="hero-stat-label">Marcas</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-count="3">0</span>
+            <span class="hero-stat-label">Sucursales</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- CATEGORIES -->
+  <section class="section-pad" id="categorias">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">🔧 Nuestro catálogo</div>
+        <h2 class="section-title text-gradient">Todo para tu pesado</h2>
+        <p class="section-subtitle">Más de 840 productos cromados y de lujo para personalizar tu cabezal</p>
+      </div>
+      <div class="categories-grid">
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20silvines%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="zap"></i></div>
+          <h3 class="category-name">Silvines / Faros</h3>
+          <p class="category-price">Desde <strong>Q145</strong> — Hasta Q5,200</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20loderas%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="shield"></i></div>
+          <h3 class="category-name">Loderas</h3>
+          <p class="category-price">Desde <strong>Q90</strong> — Hasta Q550</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20bocinas%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="megaphone"></i></div>
+          <h3 class="category-name">Bocinas</h3>
+          <p class="category-price">Desde <strong>Q250</strong> — Hasta Q800</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20espejos%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="square"></i></div>
+          <h3 class="category-name">Espejos</h3>
+          <p class="category-price">Desde <strong>Q200</strong> — Hasta Q1,200</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20escapes%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="wind"></i></div>
+          <h3 class="category-name">Escapes</h3>
+          <p class="category-price">Desde <strong>Q250</strong> — Hasta Q5,000</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20iluminacion%20LED%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="sparkles"></i></div>
+          <h3 class="category-name">Iluminación LED</h3>
+          <p class="category-price">Desde <strong>Q50</strong> — Hasta Q600</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20aros%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="disc"></i></div>
+          <h3 class="category-name">Aros / Rines</h3>
+          <p class="category-price">Desde <strong>Q190</strong> — Hasta Q5,200</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20persianas%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="grid"></i></div>
+          <h3 class="category-name">Persianas</h3>
+          <p class="category-price">Desde <strong>Q550</strong> — Hasta Q9,500</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20antenas%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="radio"></i></div>
+          <h3 class="category-name">Antenas</h3>
+          <p class="category-price">Desde <strong>Q325</strong> — Hasta Q1,200</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20timones%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="circle-dashed"></i></div>
+          <h3 class="category-name">Timones</h3>
+          <p class="category-price">Desde <strong>Q300</strong> — Hasta Q1,400</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+      </div>
+      <div class="text-center" style="margin-top: 2.5rem;">
+        <a href="#tienda" class="btn btn-outline">🛒 Ver Tienda Completa</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- TIENDA (Dynamic Catalog) -->
+  <section class="section-pad" id="tienda">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">🛒 Tienda en línea</div>
+        <h2 class="section-title text-gradient">Compra directo</h2>
+        <p class="section-subtitle">Elige tus productos y mándanos el pedido por WhatsApp</p>
+      </div>
+
       <!-- ══ HOW TO BUY BANNER ══ -->
       <div class="how-to-buy-banner fade-in">
         <div class="htb-title">📋 ¿Cómo hago mi pedido?</div>
