@@ -523,6 +523,13 @@ function selectQuickFilter(catName, pill) {
 
 function applyFilters() {
   var rawSearch = (document.getElementById('searchInput').value || '').toLowerCase().trim();
+  
+  // Función auxiliar para quitar acentos y tildes
+  var removeAccents = function(s) { 
+    return s.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); 
+  };
+  rawSearch = removeAccents(rawSearch);
+  
   var cat = document.getElementById('filterCategory').value;
   var brand = document.getElementById('filterBrand').value;
   var stockOnly = document.getElementById('filterStock').classList.contains('active');
@@ -532,25 +539,41 @@ function applyFilters() {
     return SYNONYMS[t] || t;
   }) : [];
 
-  filteredProducts = allProducts.filter(function(p) {
+  filteredProducts = allProducts.map(function(p) {
+    p.filterScore = 0; // Puntaje de relevancia para la búsqueda
+    return p;
+  }).filter(function(p) {
     if (cat && p.categoria !== cat) return false;
     if (brand && p.marca !== brand) return false;
     if (stockOnly && p.existencia <= 0) return false;
+    
     if (terms.length > 0) {
-      var haystack = (p.nombre + ' ' + p.marca + ' ' + p.modelo + ' ' + p.categoria + ' ' + (p.searchExtra || '')).toLowerCase();
+      var haystack = removeAccents((p.nombre + ' ' + p.marca + ' ' + p.modelo + ' ' + p.categoria + ' ' + (p.searchExtra || '')).toLowerCase());
+      var matchCount = 0;
       for (var t = 0; t < terms.length; t++) {
-        if (haystack.indexOf(terms[t]) === -1) return false;
+        // Buscar el término en el haystack (si encuentra suma puntos)
+        if (haystack.indexOf(terms[t]) !== -1) {
+          matchCount++;
+        }
       }
+      // Si no coincide NINGUNA palabra de la búsqueda, ocultar. (Búsqueda flexible OR)
+      if (matchCount === 0) return false;
+      p.filterScore = matchCount;
+    } else {
+      p.filterScore = 1;
     }
     return true;
   });
 
-  // ─── SORTING: Images first, then placeholders ───────────
+  // ─── SORTING ───────────
   filteredProducts.sort(function(a, b) {
+    // 1. Relevancia de búsqueda (los que tienen más palabras coincidentes van primero)
+    if (b.filterScore !== a.filterScore) return b.filterScore - a.filterScore;
+    // 2. Tienen imagen vs Placeholder
     var scoreA = a.imagen ? 2 : (a.modelo ? 1 : 0);
     var scoreB = b.imagen ? 2 : (b.modelo ? 1 : 0);
     if (scoreA !== scoreB) return scoreB - scoreA;
-    // Secondary sort: presence of stock
+    // 3. Existencias
     if (a.existencia !== b.existencia) return b.existencia - a.existencia;
     return 0;
   });
