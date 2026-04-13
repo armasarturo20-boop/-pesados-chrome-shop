@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesados Chrome Shop — Accesorios Premium para Camiones | Guatemala</title>
+  <meta name="description" content="Accesorios de lujo y cromo para cabezales y camiones pesados en Guatemala. Silvines, loderas, escapes, iluminación LED y más. Envío a todo el país. Compra por WhatsApp.">
+  <meta name="keywords" content="accesorios camiones, cromo para trucks, silvines, loderas, escapes cromados, luces LED, Freightliner, Kenworth, International, Hino, Guatemala">
+  <meta property="og:title" content="Pesados Chrome Shop — Accesorios Premium para Camiones">
+  <meta property="og:description" content="De la cabeza hasta las ruedas. Accesorios de lujo y cromo para tu cabezal.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pesadosgt.com">
+  <meta name="theme-color" content="#FF6B1A">
+  <link rel="icon" type="image/png" href="img/logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="navbar-logo">
+        <img src="img/logo.png" alt="Pesados Chrome Shop Logo">
+        <div class="navbar-logo-text">
+          Pesados
+          <span>Chrome Shop</span>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#tienda">Tienda</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#marcas">Marcas</a>
+        <a href="#como-comprar">Cómo Comprar</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#tienda" onclick="openCart()" target="_blank" class="nav-cta">🛒 Mi Carrito</a>
+      </div>
+      <button class="nav-cart-btn" id="cartToggle" aria-label="Carrito">
+        🛒 <span id="cartBadge" class="cart-badge">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="img/hero.jpg" alt="Camión cromado" loading="eager">
+    </div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-pretitle">🚛 Pesados Chrome Shop</div>
+        <h1 class="hero-title">Donde el cromo<br>se encuentra con<br>la carretera</h1>
+        <p class="hero-desc">Accesorios premium para el transportista que convierte su cabezal en una leyenda. <strong>De la cabeza hasta las ruedas.</strong></p>
+        <div class="hero-buttons">
+          <a href="#tienda" class="btn btn-primary">🔥 Explorar Tienda</a>
+          <a href="https://wa.me/50252161532?text=Hola!%20Quiero%20cotizar%20accesorios%20para%20mi%20camion" target="_blank" class="btn btn-whatsapp">🛒 Agregar al Carrito</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-count="840">0</span>
+            <span class="hero-stat-label">Productos</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-count="20">0</span>
+            <span class="hero-stat-label">Marcas</span>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-number" data-count="3">0</span>
+            <span class="hero-stat-label">Sucursales</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- CATEGORIES -->
+  <section class="section-pad" id="categorias">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">🔧 Nuestro catálogo</div>
+        <h2 class="section-title text-gradient">Todo para tu pesado</h2>
+        <p class="section-subtitle">Más de 840 productos cromados y de lujo para personalizar tu cabezal</p>
+      </div>
+      <div class="categories-grid">
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20silvines%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="zap"></i></div>
+          <h3 class="category-name">Silvines / Faros</h3>
+          <p class="category-price">Desde <strong>Q145</strong> — Hasta Q5,200</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20loderas%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="shield"></i></div>
+          <h3 class="category-name">Loderas</h3>
+          <p class="category-price">Desde <strong>Q90</strong> — Hasta Q550</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20bocinas%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="megaphone"></i></div>
+          <h3 class="category-name">Bocinas</h3>
+          <p class="category-price">Desde <strong>Q250</strong> — Hasta Q800</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20espejos%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="square"></i></div>
+          <h3 class="category-name">Espejos</h3>
+          <p class="category-price">Desde <strong>Q200</strong> — Hasta Q1,200</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20escapes%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="wind"></i></div>
+          <h3 class="category-name">Escapes</h3>
+          <p class="category-price">Desde <strong>Q250</strong> — Hasta Q5,000</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20iluminacion%20LED%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="sparkles"></i></div>
+          <h3 class="category-name">Iluminación LED</h3>
+          <p class="category-price">Desde <strong>Q50</strong> — Hasta Q600</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20aros%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="disc"></i></div>
+          <h3 class="category-name">Aros / Rines</h3>
+          <p class="category-price">Desde <strong>Q190</strong> — Hasta Q5,200</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20persianas%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="grid"></i></div>
+          <h3 class="category-name">Persianas</h3>
+          <p class="category-price">Desde <strong>Q550</strong> — Hasta Q9,500</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20antenas%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="radio"></i></div>
+          <h3 class="category-name">Antenas</h3>
+          <p class="category-price">Desde <strong>Q325</strong> — Hasta Q1,200</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+        <a href="https://wa.me/50252161532?text=Hola!%20Busco%20timones%20para%20mi%20camion" target="_blank" class="category-card fade-in">
+          <div class="category-icon"><i data-lucide="circle-dashed"></i></div>
+          <h3 class="category-name">Timones</h3>
+          <p class="category-price">Desde <strong>Q300</strong> — Hasta Q1,400</p>
+          <span class="category-cta">Ver Productos <span class="arrow">→</span></span>
+        </a>
+      </div>
+      <div class="text-center" style="margin-top: 2.5rem;">
+        <a href="#tienda" class="btn btn-outline">🛒 Ver Tienda Completa</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- TIENDA (Dynamic Catalog) -->
+  <section class="section-pad" id="tienda">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">🛒 Tienda en línea</div>
+        <h2 class="section-title text-gradient">Compra directo</h2>
+        <p class="section-subtitle">Elige tus productos y mándanos el pedido por WhatsApp</p>
+      </div>
+
+      <!-- ══ HOW TO BUY BANNER ══ -->
+      <div class="how-to-buy-banner fade-in">
+        <div class="htb-title">📋 ¿Cómo hago mi pedido?</div>
+        <div class="htb-steps">
+          <div class="htb-step">
+            <div class="htb-step-icon">🔍</div>
+            <div class="htb-step-num">1</div>
+            <div class="htb-step-text">Busca tu<br><strong>producto</strong></div>
+          </div>
+          <div class="htb-arrow">→</div>
+          <div class="htb-step">
+            <div class="htb-step-icon">🛒</div>
+            <div class="htb-step-num">2</div>
+            <div class="htb-step-text">Agrégalo al<br><strong>carrito</strong></div>
+          </div>
+          <div class="htb-arrow">→</div>
+          <div class="htb-step">
+            <div class="htb-step-icon">💬</div>
+            <div class="htb-step-num">3</div>
+            <div class="htb-step-text">Manda el pedido<br><strong>por WhatsApp</strong></div>
+          </div>
+          <div class="htb-arrow">→</div>
+          <div class="htb-step">
+            <div class="htb-step-icon">✅</div>
+            <div class="htb-step-num">4</div>
+            <div class="htb-step-text">¡Nosotros lo<br><strong>procesamos!</strong></div>
+          </div>
+        </div>
+        <div class="htb-note">
+          💡 <strong>Tip:</strong> Puedes agregar varios productos al carrito y mandarlos todos juntos en un solo mensaje
+        </div>
+      </div>
+
+      <!-- ══ SEARCH BAR ══ -->
+      <div class="search-hero fade-in">
+        <div class="search-hero-inner">
+          <span class="search-hero-icon">🔍</span>
+          <input type="text" id="searchInput" class="search-hero-input"
+            placeholder="¿Qué buscas? Ej: silvin cascadia, lodera hino, escape kenworth…"
+            autocomplete="off" spellcheck="false">
+          <button class="search-clear-btn" id="searchClearBtn" title="Limpiar">✕</button>
+        </div>
+        <p class="search-hint">Escribe el nombre o marca de tu camión y encuentra tu pieza al instante</p>
+      </div>
+
+      <!-- ══ CATEGORY PILLS ══ -->
+      <div class="cat-filter-section fade-in">
+        <div class="cat-filter-label">📂 Filtrar por categoría:</div>
+        <div class="cat-pills" id="quickFilters">
+          <!-- Generados por JS -->
+        </div>
+      </div>
+
+      <!-- ══ ADVANCED FILTERS (collapsible) ══ -->
+      <div class="adv-filters-wrap fade-in">
+        <button class="adv-filters-toggle" id="advFiltersToggle">
+          <span>⚙️ Filtros avanzados</span>
+          <span class="adv-toggle-arrow">▼</span>
+        </button>
+        <div class="adv-filters-panel" id="advFiltersPanel">
+          <div class="adv-filters-inner">
+            <div class="adv-filter-group">
+              <label class="adv-filter-label">🚛 Marca del camión</label>
+              <select class="adv-filter-select" id="filterBrand">
+                <option value="">Todas las marcas</option>
+              </select>
+            </div>
+            <div class="adv-filter-group">
+              <label class="adv-filter-label">📦 Disponibilidad</label>
+              <button class="adv-stock-btn" id="filterStock">
+                <span class="adv-stock-icon">⚪</span>
+                <span class="adv-stock-text">Mostrar todos los productos</span>
+              </button>
+            </div>
+            <div class="adv-filter-group">
+              <label class="adv-filter-label">🗂️ Categoría (lista)</label>
+              <select class="adv-filter-select" id="filterCategory">
+                <option value="">Todas las categorías</option>
+              </select>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results count + active filters -->
+      <div class="shop-results-bar">
+        <div class="shop-results-count" id="resultsCount"></div>
+        <button class="clear-all-btn" id="clearAllFilters" style="display:none;">🗑️ Limpiar filtros</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="products-grid" id="productsGrid">
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+        <div class="skeleton skeleton-card"></div>
+      </div>
+      <div class="load-more-wrap" id="loadMoreWrap" style="display:none;">
+        <button class="btn btn-outline" id="loadMoreBtn">📦 Ver más productos</button>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- BRANDS MARQUEE -->
+  <section class="section-pad" id="marcas">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">🚛 Marcas compatibles</div>
+        <h2 class="section-title text-gradient">Todas las marcas</h2>
+        <p class="section-subtitle">Accesorios para los cabezales más populares de la carretera</p>
+      </div>
+    </div>
+    <div style="overflow: hidden; padding: 1rem 0;">
+      <div class="brands-track" id="brandsTrack">
+        <div class="brand-item">Freightliner</div>
+        <div class="brand-item">Kenworth</div>
+        <div class="brand-item">International</div>
+        <div class="brand-item">Hino</div>
+        <div class="brand-item">Peterbilt</div>
+        <div class="brand-item">Volvo</div>
+        <div class="brand-item">Isuzu</div>
+        <div class="brand-item">Mack</div>
+        <div class="brand-item">Mercedes</div>
+        <div class="brand-item">Nissan UD</div>
+        <div class="brand-item">Ford</div>
+        <div class="brand-item">JAC</div>
+        <div class="brand-item">Fotón</div>
+        <div class="brand-item">Scania</div>
+        <!-- Duplicates for infinite scroll -->
+        <div class="brand-item">Freightliner</div>
+        <div class="brand-item">Kenworth</div>
+        <div class="brand-item">International</div>
+        <div class="brand-item">Hino</div>
+        <div class="brand-item">Peterbilt</div>
+        <div class="brand-item">Volvo</div>
+        <div class="brand-item">Isuzu</div>
+        <div class="brand-item">Mack</div>
+        <div class="brand-item">Mercedes</div>
+        <div class="brand-item">Nissan UD</div>
+        <div class="brand-item">Ford</div>
+        <div class="brand-item">JAC</div>
+        <div class="brand-item">Fotón</div>
+        <div class="brand-item">Scania</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- WHATSAPP BOT -->
+  <section class="bot-section section-pad" id="bot-whatsapp">
+    <div class="container">
+      <div class="bot-grid">
+        <div class="fade-in-left">
+          <div class="section-badge">🤖 Bot inteligente</div>
+          <h2 class="section-title text-gradient">Compra en segundos<br>por WhatsApp</h2>
+          <p style="color: var(--cromo-medio); font-size: 1.05rem; margin-top: 1rem; line-height: 1.7;">Nuestro bot inteligente conoce <strong style="color:var(--cromo-claro)">cada pieza del catálogo</strong>. Solo dile qué buscas — marca, modelo y pieza — y te da precio, disponibilidad y fotos al instante.</p>
+          <div class="bot-steps">
+            <div class="bot-step">
+              <div class="bot-step-num">1</div>
+              <div class="bot-step-text"><strong>Escríbenos por WhatsApp</strong>Haz clic en "Cotizar" y comienza a chatear</div>
+            </div>
+            <div class="bot-step">
+              <div class="bot-step-num">2</div>
+              <div class="bot-step-text"><strong>Dile qué pieza necesitas</strong>Marca, modelo y año de tu camión</div>
+            </div>
+            <div class="bot-step">
+              <div class="bot-step-num">3</div>
+              <div class="bot-step-text"><strong>Recibe opciones con precio</strong>Fotos, existencia y precio al instante</div>
+            </div>
+            <div class="bot-step">
+              <div class="bot-step-num">4</div>
+              <div class="bot-step-text"><strong>Agrega al carrito y paga</strong>Depósito bancario o tarjeta fácil</div>
+            </div>
+          </div>
+          <div style="margin-top: 2rem;">
+            <a href="#tienda" onclick="openCart()" target="_blank" class="btn btn-whatsapp">🛒 Iniciar Pedido</a>
+          </div>
+        </div>
+        <div class="fade-in-right">
+          <div class="wa-mockup">
+            <div class="wa-header">
+              <div class="wa-avatar">🚛</div>
+              <div>
+                <div class="wa-name">Pesados Chrome Shop</div>
+                <div class="wa-status">en línea</div>
+              </div>
+            </div>
+            <div class="wa-chat" id="waChat">
+              <div class="wa-msg wa-msg-user" style="animation-delay: 0.3s;">
+                Hola, busco silvines para cascadia
+                <div class="wa-msg-time">10:23 AM ✓✓</div>
+              </div>
+              <div class="wa-msg wa-msg-bot" style="animation-delay: 0.9s;">
+                ¡Que chilero, socio! 🚛 Encontré <b>10</b> opciones:<br><br>
+                1️⃣ PAR Silvines Cascadia Fondo Cromo ~Q.4,500<br>
+                2️⃣ PAR Silvines Columbia Fondo Cromo ~Q.3,800<br>
+                3️⃣ Silvin Kenworth LED T661 R ~Q.1,650<br><br>
+                📦 7 más<br><br>
+                Responda con el <b>número</b>
+                <div class="wa-msg-time">10:23 AM</div>
+              </div>
+              <div class="wa-msg wa-msg-user" style="animation-delay: 1.5s;">
+                1
+                <div class="wa-msg-time">10:24 AM ✓✓</div>
+              </div>
+              <div class="wa-msg wa-msg-bot" style="animation-delay: 2.1s;">
+                🚛 <b>PAR Silvines Cascadia Fondo Cromo</b><br><br>
+                Precio: <b>Q.4,500.00</b><br><br>
+                ✅ En existencia: 6 unidades
+                <div class="wa-msg-time">10:24 AM</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- HOW TO BUY -->
+  <section class="section-pad" id="como-comprar">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">🛒 Proceso de compra</div>
+        <h2 class="section-title text-gradient">Comprar es fácil</h2>
+        <p class="section-subtitle">En 5 pasos tienes tu pedido en camino</p>
+      </div>
+      <div class="buy-steps-grid">
+        <div class="buy-step-card fade-in">
+          <div class="buy-step-icon">💬</div>
+          <h3 class="buy-step-title">1. Elige tu producto</h3>
+          <p class="buy-step-desc">Busca por WhatsApp o en nuestra tienda web. El bot te ayuda.</p>
+        </div>
+        <div class="buy-step-card fade-in">
+          <div class="buy-step-icon">✅</div>
+          <h3 class="buy-step-title">2. Confirma existencia</h3>
+          <p class="buy-step-desc">Verificamos stock y te damos el precio exacto.</p>
+        </div>
+        <div class="buy-step-card fade-in">
+          <div class="buy-step-icon">🏛️</div>
+          <h3 class="buy-step-title">3. Deposita</h3>
+          <p class="buy-step-desc">Banco Industrial, G&T, Banrural o Visa/MasterCard.</p>
+        </div>
+        <div class="buy-step-card fade-in">
+          <div class="buy-step-icon">📸</div>
+          <h3 class="buy-step-title">4. Envía comprobante</h3>
+          <p class="buy-step-desc">Manda la foto del baucher por WhatsApp.</p>
+        </div>
+        <div class="buy-step-card fade-in">
+          <div class="buy-step-icon">🚚</div>
+          <h3 class="buy-step-title">5. Recibe tu pedido</h3>
+          <p class="buy-step-desc">Envío Q40 a todo Guatemala. 1-3 días hábiles.</p>
+        </div>
+      </div>
+      <div class="text-center fade-in" style="margin-top: 2.5rem;">
+        <a href="https://wa.me/50252161532?text=Hola!%20Quiero%20hacer%20un%20pedido" target="_blank" class="btn btn-primary">🛒 Hacer mi pedido ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- GALLERY -->
+  <section class="section-pad" id="galeria">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">📸 Social proof</div>
+        <h2 class="section-title text-gradient">La envidia de la carretera</h2>
+        <p class="section-subtitle">Camiones que ya llevan el sello Pesados Chrome Shop</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item fade-in">
+          <img src="img/gallery1.jpg" alt="Iluminación Premium" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Iluminación Premium</span>
+            <span class="gallery-desc">Personalización completa</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="img/gallery2.jpg" alt="Escapes Cromados" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Escapes Cromados</span>
+            <span class="gallery-desc">Estilo y potencia</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="img/gallery3.jpg" alt="Aros de Lujo" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Aros de Lujo</span>
+            <span class="gallery-desc">Brillo en cada rodaje</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="img/hero.jpg" alt="Cabezales de Leyenda" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Cabezales de Leyenda</span>
+            <span class="gallery-desc">De la cabeza a las ruedas</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="img/gallery1.jpg" alt="Bocinas Basuri" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Bocinas Basuri</span>
+            <span class="gallery-desc">18, 20 y 22 tonos</span>
+          </div>
+        </div>
+        <div class="gallery-item fade-in">
+          <img src="img/gallery2.jpg" alt="Protección y Estilo" loading="lazy">
+          <div class="gallery-overlay">
+            <span class="gallery-caption">Protección y Estilo</span>
+            <span class="gallery-desc">Loderas y accesorios</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-divider"></div>
+
+  <!-- LOCATION -->
+  <section class="section-pad" id="ubicacion">
+    <div class="container">
+      <div class="section-header fade-in">
+        <div class="section-badge">📍 Visítanos</div>
+        <h2 class="section-title text-gradient">Nuestras sucursales</h2>
+        <p class="section-subtitle">Presentes en Guatemala, Quetzaltenango y Huehuetenango</p>
+      </div>
+      <div class="location-grid">
+        <div class="location-card fade-in">
+          <div class="location-card-icon">🏪</div>
+          <h3 class="location-card-title">Guatemala</h3>
+          <div class="location-card-info">
+            <p>📍 Calzada Aguilar Batres 30-75, Zona 12</p>
+            <p>📞 5216-1532</p>
+            <p>⏰ Lun-Vie: 8am-5pm | Sáb: 8am-1pm</p>
+          </div>
+        </div>
+        <div class="location-card fade-in">
+          <div class="location-card-icon">🏪</div>
+          <h3 class="location-card-title">Quetzaltenango</h3>
+          <div class="location-card-info">
+            <p>📍 9 Calle 0-52 z. 8 Periférico, Xela</p>
+            <p>📞 5216-1532 / 3126-8906</p>
+            <p>⏰ Lun-Vie: 8am-5pm | Sáb: 8am-1pm</p>
+          </div>
+        </div>
+        <div class="location-card fade-in">
+          <div class="location-card-icon">🏪</div>
+          <h3 class="location-card-title">Huehuetenango</h3>
+          <div class="location-card-info">
+            <p>📍 Cámbote z11 Huehuetenango</p>
+            <p>📞 7934-4327 / 3039-3882</p>
+            <p>⏰ Lun-Vie: 8am-5pm | Sáb: 8am-1pm</p>
+          </div>
+        </div>
+      </div>
+      <div class="text-center fade-in" style="margin-top: 2.5rem;">
+        <a href="https://wa.me/50252161532?text=Hola!%20Quiero%20visitar%20su%20tienda" target="_blank" class="btn btn-outline">📍 ¿Cómo llegar?</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="navbar-logo" style="margin-bottom: 0.5rem;">
+            <img src="https://pesadosgt.com/wp-content/uploads/2024/09/cropped-logo-pesados-192x192.png" alt="Pesados Chrome Shop" style="height: 50px;">
+            <div class="navbar-logo-text">Pesados<span>Chrome Shop</span></div>
+          </a>
+          <p>De la cabeza hasta las ruedas. Accesorios de lujo y cromo para cabezales y camiones pesados en Guatemala.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/PesadosChromeGT" target="_blank" class="footer-social-link" aria-label="Facebook">📘</a>
+            <a href="https://www.instagram.com/pesadoschromeshop/" target="_blank" class="footer-social-link" aria-label="Instagram">📸</a>
+            <a href="https://www.tiktok.com/@pesadoschromeshop" target="_blank" class="footer-social-link" aria-label="TikTok">🎵</a>
+            <a href="https://www.youtube.com/@PesadosChromeShop" target="_blank" class="footer-social-link" aria-label="YouTube">▶️</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Categorías</h4>
+          <div class="footer-links">
+            <a href="https://pesadosgt.com/product-category/exterior/silvines/">Silvines</a>
+            <a href="https://pesadosgt.com/product-category/exterior/loderas/">Loderas</a>
+            <a href="https://pesadosgt.com/product-category/exterior/bocinas/">Bocinas</a>
+            <a href="https://pesadosgt.com/product-category/exterior/escapes/">Escapes</a>
+            <a href="https://pesadosgt.com/product-category/exterior/iluminacion/">Iluminación</a>
+            <a href="https://pesadosgt.com/product-category/exterior/aros/">Aros</a>
+            <a href="https://pesadosgt.com/product-category/exterior/antenas/">Antenas</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Marcas</h4>
+          <div class="footer-links">
+            <a href="https://pesadosgt.com/product-category/marcas/freightliner/">Freightliner</a>
+            <a href="https://pesadosgt.com/product-category/marcas/kenworth/">Kenworth</a>
+            <a href="https://pesadosgt.com/product-category/marcas/international/">International</a>
+            <a href="https://pesadosgt.com/product-category/marcas/hino/">Hino</a>
+            <a href="https://pesadosgt.com/product-category/marcas/isuzu/">Isuzu</a>
+            <a href="https://pesadosgt.com/product-category/marcas/volvo/">Volvo</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Contacto</h4>
+          <div class="footer-links">
+            <a href="tel:+50252161532">📞 5216-1532</a>
+            <a href="mailto:Información@pesadosgt.com">📧 información@pesadosgt.com</a>
+            <a href="https://wa.me/50252161532" target="_blank">💬 WhatsApp</a>
+            <a href="https://pesadosgt.com/tienda/" target="_blank">🛒 Tienda Online</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 <a href="https://pesadosgt.com">Pesados Chrome Shop</a> — Importadora GH S.A. — De la cabeza hasta las ruedas 🚛🔥</p>
+        <p class="footer-copy">Envíos a todo Guatemala 🇬🇹</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRODUCT MODAL -->
+  <div class="modal-overlay" id="productModal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-content">
+      <div class="modal-img" id="modalImg"></div>
+      <div class="modal-info">
+        <span class="modal-cat" id="modalCat"></span>
+        <h2 class="modal-name" id="modalName"></h2>
+        <span class="modal-sku" id="modalSku"></span>
+        <div class="modal-price" id="modalPrice"></div>
+        <div class="modal-stock" id="modalStock"></div>
+        <div class="modal-qty">
+          <button id="modalQtyMinus">−</button>
+          <span class="modal-qty-value" id="modalQtyValue">1</span>
+          <button id="modalQtyPlus">+</button>
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-primary" id="modalAddToCart" style="width:100%;justify-content:center;">🛒 Agregar al Carrito</button>
+          <a class="btn btn-whatsapp" id="modalWhatsApp" target="_blank" style="width:100%;justify-content:center;">🛒 Agregar al Carrito</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CART OVERLAY -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <span class="cart-header-title">🛒 Mi Carrito</span>
+      <button class="cart-header-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">
+        <div class="cart-empty-icon">🛒</div>
+        <p>Tu carrito está vacío</p>
+        <a href="#tienda" class="btn btn-outline" style="font-size:0.8rem;padding:0.6rem 1.5rem;" id="cartShopLink">Explorar tienda</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <!-- How-to hint inside cart -->
+      <div class="cart-how-to">
+        <div class="cart-how-to-steps">
+          <span>🛒 Agrega productos</span>
+          <span class="cart-how-arrow">→</span>
+          <span>📝 Llena tus datos</span>
+          <span class="cart-how-arrow">→</span>
+          <span>💬 Envía por WhatsApp</span>
+        </div>
+      </div>
+      <div class="cart-totals">
+        <div class="cart-total-row"><span>Subtotal</span><span id="cartSubtotal">Q0</span></div>
+        <div class="cart-total-row"><span>Envío</span><span id="cartShipping" style="color:var(--naranja)">Q40.00</span></div>
+        <div class="cart-total-row total"><span>Total</span><span id="cartTotal">Q0</span></div>
+      </div>
+      <div class="checkout-form">
+        <input type="text" class="checkout-input" id="checkoutName" placeholder="👤 Tu nombre completo">
+        <input type="tel" class="checkout-input" id="checkoutPhone" placeholder="📞 Tu número de teléfono">
+      </div>
+      <button class="cart-checkout-btn" id="checkoutBtn">💬 Enviar pedido por WhatsApp</button>
+      <p class="cart-checkout-note">Al hacer clic se abrirá WhatsApp con tu pedido listo para enviar</p>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/50252161532?text=Hola!%20Vi%20su%20pagina%20y%20quiero%20cotizar" target="_blank" class="wa-float" aria-label="WhatsApp">💬</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
